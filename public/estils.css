@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #2c3e50;
+    color: #fff;
+}
+.controls {
+    margin: 20px;
+}
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+#tauler {
+    width: 300px;
+    height: 300px;
+    margin: 20px auto;
+    position: relative;
+    background-color: #34495e;
+    border: 3px solid #2ecc71;
+}
+.peça {
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+    border: 2px solid #2c3e50;
+    transition: transform 0.3s ease; 
+    cursor: pointer;
+    overflow: hidden;
+    background-color: #fff;
+}
+.peça img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+.peça.buida {
+    background-color: transparent;
+    border: none;
+    cursor: default;
+}
+.peça.buida img {
+    display: none;
+}
+.amagat {
+    display: none;
+}
+#missatge-guanyador {
+    color: #2ecc71;
+    margin-top: 20px;
+}
